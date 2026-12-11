@@ -1,0 +1,32 @@
+spec_version: v1.34
+identifier: USI-LS-Russian
+name: USI Life Support Russian
+abstract: Неофициальный русификатор USI Life Support — части, конвертеры и интерфейс
+author: <впишите свой ник>
+license: MIT
+release_status: stable
+ksp_version_min: 1.8
+ksp_version_max: 1.12.99
+
+# Вариант А (рекомендуется): хостинг на SpaceDock.
+# После загрузки архива на https://spacedock.info подставьте его id (число из адреса страницы):
+# $kref: '#/ckan/spacedock/<ID>'
+#
+# Вариант Б: релизы на GitHub (нужен стабильный URL релиза и отдельный тег на версию):
+# $kref: '#/ckan/github/<USER>/<REPO>'
+# x_netkan_github:
+#   use_archive_name: false
+#   use_source_archive: true
+#
+# Пока не опубликовано — замените $kref на прямую ссылку на архив:
+# download:
+#   - https://example.com/USI-LS-Russian-1.2.2.zip
+
+depends:
+  - name: USI-LS
+  - name: ModuleManager
+  - name: Harmony2
+
+install:
+  - find: GameData/USI-LS-Russian
+    install_to: GameData
